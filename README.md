@@ -21,12 +21,16 @@ When a model performs better, how much of the gain comes from the KAN itself? We
 
 ## Selected research
 
-| Project | My contribution |
-| :--- | :--- |
-| **Fetal monitoring** | I led a team building a model that combines short-term changes in fetal heart rate with longer trends in cardiotocography (CTG) recordings to classify fetal status. |
-| **DI-KAN** | I evaluated domain-adversarial training for our team’s retinal vessel segmentation model using DRIVE, HRF and CHASE_DB1. |
-| **[U-KAN](https://github.com/Simon-Tisa/AI_CourseWork)** | Our team reproduced U-KAN for a course project. I added an attention module and led our review of the [results](https://github.com/Simon-Tisa/AI_CourseWork/blob/course-paper-ukan/experiments/tables/segmentation_results.csv). In matched runs, attention lowered validation Dice on both datasets. |
-| **Broad learning** | I explored lightweight models for biomedical data and built a vision module to classify contaminants on solar panels for a cleaning robot. |
+<a href="https://github.com/Simon-Tisa/Simon-Tisa/blob/main/research/ctg.md"><img width="49%" src="assets/ctg.svg" alt="Fetal monitoring · Team lead · Read how we combined short changes in heart rate with longer trends."></a>
+<a href="https://github.com/Simon-Tisa/Simon-Tisa/blob/main/research/dikan.md"><img width="49%" src="assets/dikan.svg" alt="DI-KAN · Research member · Read how I tested domain alignment for retinal vessel segmentation."></a>
+
+**[Fetal monitoring](https://github.com/Simon-Tisa/Simon-Tisa/blob/main/research/ctg.md)** · I led a team building a model that combines short changes in fetal heart rate with longer trends to classify fetal status.
+
+**[DI-KAN](https://github.com/Simon-Tisa/Simon-Tisa/blob/main/research/dikan.md)** · I tested whether domain-adversarial training could help our retinal vessel segmentation model learn across DRIVE, HRF and CHASE_DB1.
+
+**[U-KAN](https://github.com/Simon-Tisa/AI_CourseWork)** · Our team reproduced U-KAN for a course project. I added an attention module and led our [review of the results](https://github.com/Simon-Tisa/AI_CourseWork#validation-results). With the same seed and training budget, attention lowered validation Dice on both datasets. [See the error maps →](https://github.com/Simon-Tisa/AI_CourseWork#prediction-gallery)
+
+**Broad learning** · I explored lightweight models for biomedical data and built a vision module to classify contaminants on solar panels for a cleaning robot.
 
 ## Foxconn internship · 2026
 
@@ -38,6 +42,12 @@ When a model performs better, how much of the gain comes from the KAN itself? We
 
 ## More projects
 
-- **[NIPT timing and risk](https://github.com/Simon-Tisa/CUMCM-2025-NIPT)** · I led our team to a **National First Prize** in the 2025 China Undergraduate Mathematical Contest in Modeling. My [Python companion](https://github.com/Simon-Tisa/CUMCM-2025-NIPT/blob/main/SOURCES.md) reproduces the fitted curves from Problem 1. [Team contributions](https://github.com/cyzChen1362/CUMCM2025C/blob/main/README.md#L45-L94) · [Original code](https://github.com/cyzChen1362/CUMCM2025C/tree/main/Original_Code)
-- **[Image Brief Agent](https://github.com/Simon-Tisa/image-brief-agent)** · I built a Streamlit app that clarifies ambiguous requests, lets users edit a brief and checks the generated image against it.
-- **[Speech command recognition](https://github.com/Simon-Tisa/Digital-Signal-Processing-Course-Design)** · I trained a PyTorch MLP on MFCC features to distinguish six spoken commands.
+| Project | A question you can explore |
+| :--- | :--- |
+| **[NIPT timing and risk](https://github.com/Simon-Tisa/CUMCM-2025-NIPT)** | [When can 31/32 beat 9/9?](https://github.com/Simon-Tisa/CUMCM-2025-NIPT#comparing-two-thresholds) I led our [team](https://github.com/cyzChen1362/CUMCM2025C) to a **National First Prize** in the 2025 China Undergraduate Mathematical Contest in Modeling. My Python companion reproduces the fitted curves and compares two timing scores. |
+| **[Speech recognition](https://github.com/Simon-Tisa/Digital-Signal-Processing-Course-Design)** | [How many test voices were new?](https://github.com/Simon-Tisa/Digital-Signal-Processing-Course-Design#how-to-interpret-this-score) I trained an MFCC-based classifier for six commands, then audited speaker overlap and added a speaker-independent split. |
+| **[Image Brief Agent](https://github.com/Simon-Tisa/image-brief-agent)** | [What should the agent ask before drawing?](https://github.com/Simon-Tisa/image-brief-agent#what-changes-after-review) I built a Streamlit app that lets users check assumptions, edit a brief and assess the generated image. |
+
+## Learning together
+
+As vice president and software lead of Jinan University’s Huawei Smart Base student club, I helped build a shared machine learning repository with study notes, tutorials and project examples for club members.

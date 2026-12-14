@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="302" viewBox="0 0 640 302" role="img" aria-labelledby="t d">
+<title id="t">DI-KAN</title><desc id="d">Schematic illustrating joint training on three retinal datasets. The branching vessel diagram is synthetic.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2=".48"><stop stop-color="#081930"/><stop offset="1" stop-color="#252453"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#c0b6ff" stop-opacity=".23"/><stop offset="1" stop-color="#c0b6ff" stop-opacity="0"/></radialGradient>
+<clipPath id="eye"><circle cx="464" cy="185" r="89"/></clipPath>
+</defs>
+<rect width="640" height="302" rx="21" fill="url(#bg)"/>
+<circle cx="590" cy="47" r="20" stroke="#c0b6ff" stroke-opacity=".5" fill="#c0b6ff" fill-opacity=".04"/>
+<path d="M583 54l14-14m-13 0h13v13" fill="none" stroke="#c0b6ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<text x="32" y="37" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#c0b6ff" letter-spacing="1.9">02   /   DI-KAN   ·   RESEARCH MEMBER</text>
+<text x="30" y="78" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#f6fbff" letter-spacing="-0.9">Learning across datasets</text>
+<circle cx="464" cy="185" r="116" fill="url(#halo)"/>
+<circle cx="464" cy="185" r="95" fill="none" stroke="#a69bf6" stroke-opacity=".5" stroke-dasharray="2 6" stroke-width="1.6"/>
+<circle cx="464" cy="185" r="89" fill="#141d46" stroke="#b4a9ff" stroke-width="1.8"/>
+<g clip-path="url(#eye)">
+<circle cx="436" cy="181" r="78" fill="url(#halo)"/>
+<circle cx="432" cy="183" r="11" fill="#d6caff" opacity=".64"/>
+<circle cx="432" cy="183" r="5.5" fill="#f2eaff"/>
+<g transform="" fill="none" stroke="#d5ccff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M431 182C441 165 439 135 467 130S509 135 521 146" transform="translate(0 0)" stroke-width="4"/>
+<path d="M432 183Q411 183 400 159T372 138" transform="translate(0 0)" stroke-width="4"/>
+<path d="M436 177Q463 152 496 159T559 190" transform="translate(0 0)" stroke-width="2.4"/>
+<path d="M445 144Q448 118 471 93" transform="translate(0 0)" stroke-width="2.4"/>
+<path d="M432 183Q430 161 417 145T414 106" transform="translate(0 0)" stroke-width="2.4"/>
+<path d="M404 166Q406 151 390 122" transform="translate(0 0)" stroke-width="2.4"/>
+<path d="M479 129Q500 123 502 103" transform="translate(0 0)" stroke-width="2.4"/>
+<path d="M455 165Q468 161 477 143" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M492 158Q505 173 519 174T544 186" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M470 130Q479 118 477 94" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M498 134Q529 136 539 159" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M416 178Q406 178 384 173T359 173" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M426 157Q428 134 434 115" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M451 122Q449 110 445 87" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M402 158Q391 150 375 158" transform="translate(0 0)" stroke-width="1.55"/>
+<path d="M516 168Q542 173 557 161" transform="translate(0 0)" stroke-width="1.55"/>
+</g>
+<g transform="translate(0 366) scale(1 -1)" fill="none" stroke="#6de5dc" stroke-linecap="round" stroke-linejoin="round">
+<path d="M431 182C441 165 439 135 467 130S509 135 521 146" transform="translate(0 0)" stroke-width="4"/>
+<path d="M432 183Q411 183 400 159T372 138" transform="translate(0 0)" stroke-width="4"/>
+<path d="M436 177Q463 152 496 159T559 190" transform="translate(-3 -3)" stroke-width="2.4"/>
+<path d="M445 144Q448 118 471 93" transform="translate(-4 -4)" stroke-width="2.4"/>
+<path d="M432 183Q430 161 417 145T414 106" transform="translate(-3 -3)" stroke-width="2.4"/>
+<path d="M404 166Q406 151 390 122" transform="translate(-4 -4)" stroke-width="2.4"/>
+<path d="M479 129Q500 123 502 103" transform="translate(-3 -3)" stroke-width="2.4"/>
+<path d="M455 165Q468 161 477 143" transform="translate(-3 -3)" stroke-width="1.55"/>
+<path d="M492 158Q505 173 519 174T544 186" transform="translate(-4 -4)" stroke-width="1.55"/>
+<path d="M470 130Q479 118 477 94" transform="translate(-3 -3)" stroke-width="1.55"/>
+<path d="M498 134Q529 136 539 159" transform="translate(-4 -4)" stroke-width="1.55"/>
+<path d="M416 178Q406 178 384 173T359 173" transform="translate(-3 -3)" stroke-width="1.55"/>
+<path d="M426 157Q428 134 434 115" transform="translate(-4 -4)" stroke-width="1.55"/>
+<path d="M451 122Q449 110 445 87" transform="translate(-3 -3)" stroke-width="1.55"/>
+<path d="M402 158Q391 150 375 158" transform="translate(-4 -4)" stroke-width="1.55"/>
+<path d="M516 168Q542 173 557 161" transform="translate(-3 -3)" stroke-width="1.55"/>
+</g>
+</g>
+<rect x="32" y="110" width="174" height="40" rx="9" fill="#70e6d8" fill-opacity=".075" stroke="#70e6d8" stroke-opacity=".4"/>
+<circle cx="51" cy="130" r="4.2" fill="#70e6d8"/>
+<text x="68" y="136" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#edf1ff" letter-spacing="0.8">DRIVE</text>
+<path d="M206 130C288 130 271 185 316 185" fill="none" stroke="#70e6d8" stroke-width="2.3"/>
+<rect x="32" y="165" width="174" height="40" rx="9" fill="#95bfff" fill-opacity=".075" stroke="#95bfff" stroke-opacity=".4"/>
+<circle cx="51" cy="185" r="4.2" fill="#95bfff"/>
+<text x="68" y="191" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#edf1ff" letter-spacing="0.8">HRF</text>
+<path d="M206 185C288 185 271 185 316 185" fill="none" stroke="#95bfff" stroke-width="2.3"/>
+<rect x="32" y="220" width="174" height="40" rx="9" fill="#c4b3ff" fill-opacity=".075" stroke="#c4b3ff" stroke-opacity=".4"/>
+<circle cx="51" cy="240" r="4.2" fill="#c4b3ff"/>
+<text x="68" y="246" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#edf1ff" letter-spacing="0.8">CHASE_DB1</text>
+<path d="M206 240C288 240 271 185 316 185" fill="none" stroke="#c4b3ff" stroke-width="2.3"/>
+<path d="M316 185h38m-8 -8l8 8-8 8" fill="none" stroke="#ddd6ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="316" cy="185" r="5" fill="#ddd6ff"/>
+</svg>
