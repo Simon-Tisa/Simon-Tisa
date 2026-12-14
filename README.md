@@ -38,6 +38,6 @@ When a model performs better, how much of the gain comes from the KAN itself? We
 
 ## More projects
 
-- **[Mathematical modeling](https://github.com/cyzChen1362/CUMCM2025C)** · Our team won a **National First Prize** in the 2025 China Undergraduate Mathematical Contest in Modeling for our analysis of non-invasive prenatal screening. [My role](https://github.com/cyzChen1362/CUMCM2025C/blob/main/README.md#L45-L60) · [Team code](https://github.com/cyzChen1362/CUMCM2025C/tree/main/Original_Code)
+- **[NIPT timing and risk](https://github.com/Simon-Tisa/CUMCM-2025-NIPT)** · I led our team to a **National First Prize** in the 2025 China Undergraduate Mathematical Contest in Modeling. My [Python companion](https://github.com/Simon-Tisa/CUMCM-2025-NIPT/blob/main/SOURCES.md) reproduces the fitted curves from Problem 1. [Team contributions](https://github.com/cyzChen1362/CUMCM2025C/blob/main/README.md#L45-L94) · [Original code](https://github.com/cyzChen1362/CUMCM2025C/tree/main/Original_Code)
 - **[Image Brief Agent](https://github.com/Simon-Tisa/image-brief-agent)** · I built a Streamlit app that clarifies ambiguous requests, lets users edit a brief and checks the generated image against it.
 - **[Speech command recognition](https://github.com/Simon-Tisa/Digital-Signal-Processing-Course-Design)** · I trained a PyTorch MLP on MFCC features to distinguish six spoken commands.
