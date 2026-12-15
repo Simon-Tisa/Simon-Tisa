@@ -7,7 +7,7 @@ I’m **Zhongguo Cai (Simon)**, an Electronic Information Engineering undergradu
 
 ## Featured project · PulseTrust
 
-**[Try the demo](https://simon-tisa.github.io/PulseTrust/#test)** · [Watch the film (1:37)](https://simon-tisa.github.io/PulseTrust/film/) · [View the code](https://github.com/Simon-Tisa/PulseTrust)
+**[Live demo](https://simon-tisa.github.io/PulseTrust/#test)** · [Film (1:37)](https://simon-tisa.github.io/PulseTrust/film/) · [Repository](https://github.com/Simon-Tisa/PulseTrust)
 
 [![Two watches show 61 bpm. Which reading would you trust? Open the PulseTrust demo.](https://raw.githubusercontent.com/Simon-Tisa/PulseTrust/main/media/cover.jpg)](https://simon-tisa.github.io/PulseTrust/#test)
 
